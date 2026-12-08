@@ -1,0 +1,19 @@
+{
+    "experiment": "hierarchical",
+    "planner_enabled": true,
+    "seed": 42,
+    "training_windows": 231,
+    "intersections": 16,
+    "horizon": 9,
+    "conditioning_steps": 6,
+    "missing_pattern": "rm_0.2",
+    "epochs": 3,
+    "steps_per_epoch": 10,
+    "batch_size": 20,
+    "losses": [
+        0.5215791493654252,
+        0.39997191429138185,
+        0.3689491078257561
+    ],
+    "device": "cpu"
+}

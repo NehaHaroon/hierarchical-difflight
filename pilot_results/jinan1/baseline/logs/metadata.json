@@ -1,0 +1,22 @@
+{
+    "dataset": "Jinan1 generated pilot",
+    "traffic_file": "anon_3_4_jinan_real.json",
+    "seed": 42,
+    "intersections": 12,
+    "actions": 8,
+    "windows": 231,
+    "window_length": 10,
+    "horizon": 9,
+    "cond_step": 6,
+    "missing_pattern": "rm_0.2",
+    "epochs": 3,
+    "steps_per_epoch": 10,
+    "batch_size": 20,
+    "use_planner": false,
+    "device": "CPU",
+    "training_losses": [
+        0.6889057874679565,
+        0.5731271862983703,
+        0.5437002450227737
+    ]
+}

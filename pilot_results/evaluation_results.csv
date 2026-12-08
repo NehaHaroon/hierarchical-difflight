@@ -1,0 +1,3 @@
+traffic_file,model,planner_enabled,seed,missing_rate,decisions,simulated_seconds,average_queue_length,average_reward
+anon_4_4_hangzhou_real.json,baseline,False,42,0.2,240,3600.0,54.71666666666667,-13.637178819444445
+anon_4_4_hangzhou_real.json,hierarchical,True,42,0.2,240,3600.0,54.80286458333333,-13.658511284722222

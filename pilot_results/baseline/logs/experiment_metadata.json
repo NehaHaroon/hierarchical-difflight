@@ -1,0 +1,19 @@
+{
+    "experiment": "baseline",
+    "planner_enabled": false,
+    "seed": 42,
+    "training_windows": 231,
+    "intersections": 16,
+    "horizon": 9,
+    "conditioning_steps": 6,
+    "missing_pattern": "rm_0.2",
+    "epochs": 3,
+    "steps_per_epoch": 10,
+    "batch_size": 20,
+    "losses": [
+        0.5168995350599289,
+        0.39798298478126526,
+        0.36981102228164675
+    ],
+    "device": "cpu"
+}
